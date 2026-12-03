@@ -1,0 +1,2193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atomy Organic Fermented Noni Concentrate | Atomy Global Leadership</title>
+  <meta name="description" content="Atomy Organic Fermented Noni Concentrate - Aged and fermented over 1,440 hours from 100% organic Hawaiian &amp; Indonesian Noni. Atomy Dream Center · Sang Soo Lee.">
+  <style>
+    :root {
+      --atomy-blue: #0072CE;
+      --atomy-sky: #00A3E0;
+      --atomy-teal: #006677;
+      --noni-green: #2E6F40;
+      --noni-green-dark: #1E4D2B;
+      --noni-leaf: #4A8B3B;
+      --noni-gold: #C89B3C;
+      --noni-cream: #F7FAF5;
+      --noni-soft: #EBF4E8;
+      --text-main: #1A2433;
+      --text-muted: #526075;
+      --border-light: #DCE6DC;
+      --bg-body: #F3F6FA;
+      --bg-card: #FFFFFF;
+      --shadow-sm: 0 4px 14px rgba(0, 56, 101, 0.06);
+      --shadow-md: 0 12px 30px rgba(0, 56, 101, 0.10);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      font-size: 16px;
+      line-height: 1.65;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      overflow-x: hidden;
+    }
+
+    /* Layout Container: Mobile vs PC View */
+    .page-shell {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 12px 48px;
+      transition: all 0.25s ease;
+    }
+
+    body.view-mobile .top-bar,
+    body.view-mobile .main-container {
+      max-width: 460px;
+      width: 100%;
+    }
+
+    body.view-pc .top-bar,
+    body.view-pc .main-container {
+      max-width: 1040px;
+      width: 100%;
+    }
+
+    /* Sticky Top Control Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-radius: 0 0 16px 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--atomy-blue);
+      letter-spacing: 0.02em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--atomy-blue), var(--noni-leaf));
+      display: inline-block;
+    }
+
+    .control-groups {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-group {
+      display: inline-flex;
+      background: #EEF3F8;
+      padding: 3px;
+      border-radius: 10px;
+      border: 1px solid #DCE5F0;
+    }
+
+    .ctrl-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      min-height: 34px;
+    }
+
+    .ctrl-btn.active {
+      background: var(--atomy-blue);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0, 114, 206, 0.28);
+    }
+
+    .ctrl-btn.view-btn.active {
+      background: var(--atomy-teal);
+      box-shadow: 0 2px 6px rgba(0, 102, 119, 0.28);
+    }
+
+    /* Main Content Flow */
+    .main-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    section.card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+
+    body.view-pc section.card {
+      padding: 36px 38px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--noni-green-dark);
+      background: var(--noni-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 23px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+
+    body.view-pc .section-title {
+      font-size: 28px;
+    }
+
+    /* SECTION 01: HERO */
+    .hero-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--noni-cream) 100%);
+      border: 1px solid #C8DEC4;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    body.view-pc .hero-grid {
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 36px;
+    }
+
+    .category-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, var(--noni-green), var(--atomy-teal));
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-size: 27px;
+      font-weight: 900;
+      color: var(--text-main);
+      line-height: 1.24;
+      margin-bottom: 8px;
+    }
+
+    body.view-pc .hero-title {
+      font-size: 35px;
+    }
+
+    .hero-headline {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--noni-green);
+      margin-bottom: 14px;
+    }
+
+    .hero-intro {
+      font-size: 15.5px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .price-pv-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: #FFFFFF;
+      border: 1.5px solid #BBD4B6;
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 18px;
+    }
+
+    .price-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .price-value {
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--atomy-blue);
+    }
+
+    .pv-value {
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--noni-green);
+    }
+
+    .pack-note {
+      grid-column: 1 / -1;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      padding-top: 8px;
+      border-top: 1px dashed #D3E2D0;
+    }
+
+    /* Image Containers */
+    .img-frame {
+      width: 100%;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 220px;
+    }
+
+    .img-frame img {
+      width: 100%;
+      height: auto;
+      max-height: 360px;
+      object-fit: contain;
+      display: block;
+      border-radius: 10px;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      min-height: 210px;
+      border: 2px dashed #CBD5E1;
+      border-radius: 12px;
+      background: #F8FAFC;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 18px;
+      color: var(--text-muted);
+      gap: 6px;
+    }
+
+    .img-placeholder strong {
+      color: var(--atomy-blue);
+      font-size: 15px;
+    }
+
+    .img-placeholder span {
+      font-size: 13px;
+    }
+
+    /* CTA Buttons */
+    .cta-group {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    body.view-pc .cta-group {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 52px;
+      padding: 14px 20px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+      text-align: center;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .cta-btn:hover:not(.disabled) {
+      transform: translateY(-2px);
+    }
+
+    .cta-buy {
+      background: linear-gradient(135deg, var(--noni-green) 0%, #3E8E52 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(46, 111, 64, 0.30);
+    }
+
+    .cta-signup {
+      background: linear-gradient(135deg, var(--atomy-blue) 0%, var(--atomy-sky) 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(0, 114, 206, 0.28);
+    }
+
+    .cta-btn.disabled {
+      opacity: 0.55;
+      pointer-events: none;
+      cursor: not-allowed;
+      box-shadow: none;
+      filter: grayscale(0.4);
+    }
+
+    .cta-notice {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--atomy-teal);
+      background: #F0F9FF;
+      border: 1px solid #BAE6FD;
+      border-radius: 10px;
+      padding: 9px 12px;
+      display: none;
+    }
+
+    .cta-notice.visible {
+      display: block;
+    }
+
+    /* SECTION 02: RECOMMENDED FOR */
+    .rec-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    body.view-pc .rec-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rec-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--noni-cream);
+      border: 1px solid #D3E4CF;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      font-size: 15.5px;
+      font-weight: 600;
+    }
+
+    .rec-check {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--noni-green);
+      color: #FFFFFF;
+      font-weight: 900;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    /* SECTION 03: KEY FEATURES */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    body.view-pc .features-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .feature-box {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      background: #FAFCFA;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .point-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--atomy-blue);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 4px 11px;
+      border-radius: 8px;
+    }
+
+    .feature-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+
+    .feature-desc {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    /* SECTION 04: PRODUCT DETAILS TABLE */
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 13px 15px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 15px;
+      vertical-align: top;
+    }
+
+    .spec-table th {
+      width: 34%;
+      background: #F4F9F4;
+      color: var(--noni-green-dark);
+      font-weight: 700;
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* SECTION 05: HOW TO USE */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    body.view-pc .steps-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .step-card {
+      background: var(--noni-soft);
+      border: 1px solid #C5DFC0;
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: var(--noni-green);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .step-title {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .step-text {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    /* SECTION 06: FAQ ACCORDION */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: #F8FAF8;
+      border: none;
+      padding: 16px 18px;
+      text-align: left;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .faq-q:hover {
+      background: #F0F7F0;
+    }
+
+    .faq-icon {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--atomy-blue);
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 16px 18px;
+      font-size: 15px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-light);
+      background: #FFFFFF;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* SECTION 07: GLOBAL SUPPORT & QR */
+    .support-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    body.view-pc .support-grid {
+      grid-template-columns: 1.15fr 0.85fr;
+    }
+
+    .leader-box {
+      background: linear-gradient(135deg, #003A70 0%, #006677 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .leader-identity {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .leader-center {
+      font-size: 20px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.3;
+    }
+
+    .leader-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: #7DD3FC;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .leader-vision-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .leader-vision-top {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: #E0F2FE;
+      text-transform: uppercase;
+      line-height: 1.4;
+    }
+
+    .leader-vision-sub {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #FDE047;
+      line-height: 1.4;
+    }
+
+    .contact-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-row {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 12px;
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .copy-mini-btn {
+      background: #FFFFFF;
+      color: #003A70;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 36px;
+    }
+
+    .copy-mini-btn:hover {
+      background: #E0F2FE;
+    }
+
+    .share-url-btn {
+      width: 100%;
+      background: #FFD23F;
+      color: #1A202C;
+      border: none;
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 48px;
+    }
+
+    .share-url-btn:hover {
+      background: #FFC700;
+    }
+
+    .copy-feedback {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FDE047;
+      min-height: 20px;
+    }
+
+    /* QR Card */
+    .qr-card {
+      background: #FFFFFF;
+      border: 1.5px solid #DCE6F2;
+      border-radius: var(--radius-md);
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .qr-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--atomy-blue);
+    }
+
+    .qr-canvas-wrap {
+      background: #FFFFFF;
+      padding: 14px;
+      border-radius: 14px;
+      border: 1px solid #E2E8F0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 248px;
+      min-height: 248px;
+    }
+
+    #qrCanvas {
+      width: 220px;
+      height: 220px;
+      display: block;
+    }
+
+    .qr-caption {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .qr-empty-msg {
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 210px;
+      line-height: 1.5;
+    }
+
+    /* SECTION 08: DISCLAIMER */
+    .disclaimer-card {
+      background: #F8FAFC;
+      border: 1px solid #DCE4EE;
+    }
+
+    .disclaimer-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .footer-motto {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--atomy-blue);
+      letter-spacing: 0.03em;
+    }
+
+    .footer-sub {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--atomy-teal);
+    }
+
+    /* WORKER-ONLY ADMIN PANEL (?admin=1 ONLY) */
+    #adminPanel {
+      display: none;
+      margin-top: 24px;
+      background: #0F172A;
+      color: #F8FAFC;
+      border: 2px solid #38BDF8;
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    #adminPanel.open {
+      display: block;
+    }
+
+    .admin-badge {
+      display: inline-block;
+      background: #0284C7;
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .admin-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .admin-desc {
+      font-size: 14px;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+    }
+
+    .admin-field {
+      margin-bottom: 14px;
+    }
+
+    .admin-field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #7DD3FC;
+      margin-bottom: 6px;
+    }
+
+    .admin-field input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #475569;
+      background: #1E293B;
+      color: #FFFFFF;
+      font-size: 15px;
+    }
+
+    .admin-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    body.view-pc .admin-actions {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .admin-btn {
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: none;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 46px;
+    }
+
+    .admin-btn-preview {
+      background: #38BDF8;
+      color: #0F172A;
+    }
+
+    .admin-btn-test {
+      background: #334155;
+      color: #F8FAFC;
+      border: 1px solid #64748B;
+    }
+
+    .admin-btn-export {
+      background: #22C55E;
+      color: #052E16;
+      grid-column: 1 / -1;
+      font-size: 15.5px;
+    }
+
+    #adminStatus {
+      margin-top: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #FDE047;
+    }
+  </style>
+</head>
+<body class="view-mobile">
+  <div class="page-shell">
+    <!-- Top Language & View Bar -->
+    <header class="top-bar">
+      <div class="brand-mini">
+        <span class="brand-dot"></span>
+        <span>ATOMY GLOBAL LEADERSHIP</span>
+      </div>
+      <div class="control-groups">
+        <div class="btn-group" role="group" aria-label="Language Selector">
+          <button type="button" class="ctrl-btn lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="ctrl-btn lang-btn" data-lang="es">ES</button>
+          <button type="button" class="ctrl-btn lang-btn" data-lang="ko">KO</button>
+        </div>
+        <div class="btn-group" role="group" aria-label="View Mode Selector">
+          <button type="button" class="ctrl-btn view-btn active" data-view="mobile" data-i18n="viewMobile">Mobile</button>
+          <button type="button" class="ctrl-btn view-btn" data-view="pc" data-i18n="viewPc">PC</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <!-- SECTION 01: HERO -->
+      <section class="card hero-card" id="sec-hero">
+        <div class="hero-grid">
+          <div>
+            <span class="category-badge" data-i18n="heroBadge">ATOMY USA · ORGANIC FERMENTED BOTANICAL</span>
+            <h1 class="hero-title" data-i18n="heroTitle">Atomy Organic Fermented Noni Concentrate</h1>
+            <p class="hero-headline" data-i18n="heroHeadline">1,440 Hours of Fermentation &amp; Aging for Daily Vitality</p>
+            <p class="hero-intro" data-i18n="heroIntro">Crafted from 100% organic Hawaiian and Indonesian Noni fruit harvested from mineral-rich volcanic soil, fermented with patented probiotics for 1,440 hours, and naturally sweetened with organic coconut sugar and calamansi.</p>
+
+            <div class="price-pv-box">
+              <div class="price-item">
+                <span class="price-label" data-i18n="priceLabel">US Member Price</span>
+                <span class="price-value" data-i18n="priceValue">Please Verify Current US Price</span>
+              </div>
+              <div class="price-item">
+                <span class="price-label" data-i18n="pvLabel">Point Value (PV)</span>
+                <span class="pv-value" data-i18n="pvValue">Please Verify</span>
+              </div>
+              <div class="pack-note" data-i18n="packSpec">Package: 1,000g (35.27 oz) Bottle (or 30g × 30 Stick Packets Set) · USDA Organic</div>
+            </div>
+
+            <div class="cta-group">
+              <a href="https://atomy.page/VGucrv22" class="cta-btn cta-buy js-buy-link" target="_blank" rel="noopener noreferrer" data-i18n="btnBuy">Buy Now</a>
+              <a href="https://us.atomy.com/gate/join/easyreg/v2/49931562" class="cta-btn cta-signup js-signup-link" target="_blank" rel="noopener noreferrer" data-i18n="btnSignup">Free Sign-Up</a>
+            </div>
+            <p class="cta-notice js-cta-notice" data-i18n="ctaNotice">Official Atomy USA purchase and registration links are currently being updated. Please contact Atomy Dream Center below for immediate assistance.</p>
+          </div>
+
+          <div class="img-frame" data-img-slot="img1.jpg" data-img-label="Main Product Image (img1.jpg)">
+            <img src="img1.jpg" alt="Atomy Organic Fermented Noni Concentrate" onerror="handleImgError(this)">
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02: RECOMMENDED FOR -->
+      <section class="card" id="sec-recommended">
+        <span class="section-eyebrow" data-i18n="recEyebrow">WHO IT IS FOR</span>
+        <h2 class="section-title" data-i18n="recTitle">Recommended For</h2>
+        <ul class="rec-list">
+          <li class="rec-item">
+            <span class="rec-check">✓</span>
+            <span data-i18n="rec1">People seeking a daily boost of natural vitality and overall wellness</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check">✓</span>
+            <span data-i18n="rec2">Busy professionals and active adults looking for antioxidant-rich plant nutrition</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check">✓</span>
+            <span data-i18n="rec3">Those who want USDA-certified organic Noni without harsh bitterness or artificial additives</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check">✓</span>
+            <span data-i18n="rec4">Individuals looking for post-exercise recovery support and daily nutritional balance</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check">✓</span>
+            <span data-i18n="rec5">Families who enjoy taking Noni straight, diluted in water, or mixed into smoothies</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- SECTION 03: KEY FEATURES -->
+      <section class="card" id="sec-features">
+        <span class="section-eyebrow" data-i18n="featEyebrow">WHY ATOMY ORGANIC FERMENTED NONI</span>
+        <h2 class="section-title" data-i18n="featTitle">3 Key Product Features</h2>
+        <div class="features-grid">
+          <article class="feature-box">
+            <span class="point-tag">POINT 01</span>
+            <h3 class="feature-title" data-i18n="feat1Title">1,440-Hour Patented Fermentation &amp; Aging</h3>
+            <div class="img-frame" data-img-slot="img2.jpg" data-img-label="POINT 01 Visual (img2.jpg)">
+              <img src="img2.jpg" alt="1440 Hours Fermentation Process" onerror="handleImgError(this)">
+            </div>
+            <p class="feature-desc" data-i18n="feat1Desc">Fermented for 1,080 hours using 7 types of patented lactic acid bacteria and aged an additional 360 hours (1,440 hours total) to enhance smoothness, flavor, and nutrient bioavailability.</p>
+          </article>
+
+          <article class="feature-box">
+            <span class="point-tag">POINT 02</span>
+            <h3 class="feature-title" data-i18n="feat2Title">100% Organic Hawaiian &amp; Indonesian Noni</h3>
+            <div class="img-frame" data-img-slot="img3.jpg" data-img-label="POINT 02 Visual (img3.jpg)">
+              <img src="img3.jpg" alt="Organic Volcanic Soil Noni" onerror="handleImgError(this)">
+            </div>
+            <p class="feature-desc" data-i18n="feat2Desc">Grown in mineral-rich volcanic soil with abundant tropical sunlight and pure rainfall, harvested only at peak ripeness and processed from fresh whole fruit without added water.</p>
+          </article>
+
+          <article class="feature-box">
+            <span class="point-tag">POINT 03</span>
+            <h3 class="feature-title" data-i18n="feat3Title">Over 200 Phytochemicals &amp; Natural Taste</h3>
+            <div class="img-frame" data-img-slot="img4.jpg" data-img-label="POINT 03 Visual (img4.jpg)">
+              <img src="img4.jpg" alt="200+ Phytochemicals and Organic Ingredients" onerror="handleImgError(this)">
+            </div>
+            <p class="feature-desc" data-i18n="feat3Desc">Rich in polyphenols, iridoids, and essential amino acids, naturally balanced with organic coconut palm sugar, organic calamansi, and organic syrup so the whole family can enjoy it easily.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 04: PRODUCT DETAILS -->
+      <section class="card" id="sec-details">
+        <span class="section-eyebrow" data-i18n="detEyebrow">OFFICIAL ATOMY USA SPECIFICATIONS</span>
+        <h2 class="section-title" data-i18n="detTitle">Product Details</h2>
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <th data-i18n="detRow1Label">Product Name</th>
+              <td data-i18n="detRow1Val">Atomy Organic Fermented Noni Concentrate</td>
+            </tr>
+            <tr>
+              <th data-i18n="detRow2Label">US Member Price / PV</th>
+              <td data-i18n="detRow2Val">Please Verify Current US Price on Atomy USA Mall</td>
+            </tr>
+            <tr>
+              <th data-i18n="detRow3Label">Net Weight / Quantity</th>
+              <td data-i18n="detRow3Val">1,000g (35.27 oz) Bottle · Also available in 30g × 30 Stick Packets (900g)</td>
+            </tr>
+            <tr>
+              <th data-i18n="detRow4Label">Main Ingredients</th>
+              <td data-i18n="detRow4Val">Organic Fermented Noni Concentrate (77.5% Fermented Noni Juice), Organic Coconut Palm Sugar, Organic Calamansi Concentrate, Organic Maltodextrin / Organic Syrup (Zero synthetic flavors, colors, or preservatives).</td>
+            </tr>
+            <tr>
+              <th data-i18n="detRow5Label">Certification</th>
+              <td data-i18n="detRow5Val">USDA Organic Certified · Patented 7-Strain Lactic Acid Fermentation</td>
+            </tr>
+            <tr>
+              <th data-i18n="detRow6Label">Suggested Use</th>
+              <td data-i18n="detRow6Val">Shake well before opening. Take 30g–40g (approx. 1 shot cup or 1 stick packet) once or twice daily, undiluted or mixed with water.</td>
+            </tr>
+            <tr>
+              <th data-i18n="detRow7Label">Distribution / Storage</th>
+              <td data-i18n="detRow7Val">Distributed by Atomy America Inc. · Refrigerate after opening and consume promptly. Store unopened bottles in a cool, dry place away from direct sunlight.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- SECTION 05: HOW TO USE -->
+      <section class="card" id="sec-howto">
+        <span class="section-eyebrow" data-i18n="howEyebrow">SIMPLE DAILY ROUTINE</span>
+        <h2 class="section-title" data-i18n="howTitle">How to Use</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">STEP 01</span>
+            <h3 class="step-title" data-i18n="step1Title">Shake Well Before Pouring</h3>
+            <p class="step-text" data-i18n="step1Desc">Gently shake the bottle before each serving so the rich fermented Noni concentrate is evenly blended.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 02</span>
+            <h3 class="step-title" data-i18n="step2Title">Take 1–2 Servings Daily</h3>
+            <p class="step-text" data-i18n="step2Desc">Enjoy 30g–40g (about 1 measuring cup) 1 to 2 times a day—straight as a wellness shot or diluted in cool or lukewarm water.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 03</span>
+            <h3 class="step-title" data-i18n="step3Title">Refrigerate After Opening</h3>
+            <p class="step-text" data-i18n="step3Desc">Keep opened bottles refrigerated to maintain peak freshness. Avoid mixing with boiling hot water.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06: FAQ -->
+      <section class="card" id="sec-faq">
+        <span class="section-eyebrow" data-i18n="faqEyebrow">COMMON QUESTIONS</span>
+        <h2 class="section-title" data-i18n="faqTitle">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span data-i18n="faq1Q">What makes Atomy Organic Fermented Noni different from regular Noni juice?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq1A">Atomy uses 100% organic Hawaiian and Indonesian Noni fermented for 1,440 hours (60 days) with 7 patented lactic acid bacteria strains, reducing the harsh odor of raw Noni while enhancing smooth taste and nutrient absorption.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq2Q">How do I check the current US member price and become an Atomy member for free?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq2A">Click any "Free Sign-Up" button on this page or scan the Membership QR Code in the Global Support section below. Atomy membership has no registration fee and no monthly auto-ship obligation, giving you direct access to official member pricing.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq3Q">How should I store Atomy Organic Fermented Noni after opening?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq3A">Because it contains no synthetic preservatives, always refrigerate the bottle after opening and keep the cap tightly closed. Natural sediment may settle at the bottom—simply shake well before pouring.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq4Q">What are the Atomy USA shipping conditions?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq4A">For individual orders in the contiguous US states, Atomy USA offers free standard shipping on orders over $120 before tax (APO/FPO/DPO free over $250; AK, HI, PR, GU, AS, VI, MP free over $600).</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 07: GLOBAL SUPPORT -->
+      <section class="card" id="sec-support">
+        <span class="section-eyebrow" data-i18n="supEyebrow">PERSONAL ASSISTANCE</span>
+        <h2 class="section-title" data-i18n="supTitle">Global Leadership Contact</h2>
+
+        <div class="support-grid">
+          <div class="leader-box">
+            <div class="leader-identity">
+              <div class="leader-center" data-i18n="leaderCenter">Atomy Dream Center</div>
+              <div class="leader-name" data-i18n="leaderName">Sang Soo Lee</div>
+              <div class="leader-vision-group">
+                <div class="leader-vision-top" data-i18n="leaderVisionTop">ATOMY GLOBAL LEADERSHIP</div>
+                <div class="leader-vision-sub" data-i18n="leaderVisionSub">Absolute Quality, Absolute Price</div>
+              </div>
+            </div>
+
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span class="contact-info">KakaoTalk: <strong>blue4world</strong></span>
+                <button type="button" class="copy-mini-btn" onclick="copyTextValue('blue4world', 'KakaoTalk ID')" data-i18n="btnCopyId">Copy ID</button>
+              </div>
+              <div class="contact-row">
+                <span class="contact-info">WhatsApp: <strong>blue4world</strong></span>
+                <button type="button" class="copy-mini-btn" onclick="copyTextValue('blue4world', 'WhatsApp ID')" data-i18n="btnCopyId2">Copy ID</button>
+              </div>
+            </div>
+
+            <div>
+              <button type="button" class="share-url-btn" onclick="copyCurrentPageUrl()" data-i18n="btnCopyPageUrl">Copy Current Page URL</button>
+              <p class="copy-feedback" id="copyStatusMsg" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="qr-card">
+            <div class="qr-title" data-i18n="qrHeading">Atomy Free Membership Sign-Up</div>
+            <div class="qr-canvas-wrap" id="qrContainer">
+              <canvas id="qrCanvas" width="220" height="220" aria-label="Atomy Free Membership QR Code" style="display: block;"></canvas>
+              <p class="qr-empty-msg" id="qrEmptyMsg" style="display: none;" data-i18n="qrEmpty">Sign-up link is being updated. Please contact us for direct registration.</p>
+            </div>
+            <div class="qr-caption" data-i18n="qrCaption">Scan QR for Free Membership</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 08: DISCLAIMER -->
+      <section class="card disclaimer-card" id="sec-disclaimer">
+        <span class="section-eyebrow" data-i18n="discEyebrow">IMPORTANT NOTICE</span>
+        <h2 class="section-title" data-i18n="discTitle">Dietary Supplement Disclaimer</h2>
+        <p class="disclaimer-text" data-i18n="discText">*These statements have not been evaluated by the Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. If you are pregnant, nursing, taking medication, or have a medical condition (such as kidney disease or potassium restrictions), please consult your healthcare professional before use.</p>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <div class="cta-group">
+          <a href="https://atomy.page/VGucrv22" class="cta-btn cta-buy js-buy-link" target="_blank" rel="noopener noreferrer" data-i18n="btnBuyFooter">Buy Now</a>
+          <a href="https://us.atomy.com/gate/join/easyreg/v2/49931562" class="cta-btn cta-signup js-signup-link" target="_blank" rel="noopener noreferrer" data-i18n="btnSignupFooter">Free Sign-Up</a>
+        </div>
+        <p class="cta-notice js-cta-notice" data-i18n="ctaNoticeFooter">Official Atomy USA purchase and registration links are currently being updated. Please contact Atomy Dream Center above for immediate assistance.</p>
+        <div>
+          <div class="footer-motto">MY SUCCESS = YOUR SUCCESS.</div>
+          <div class="footer-sub">ATOMY DREAM CENTER · GLOBAL ATOMY LEADERSHIP</div>
+        </div>
+      </footer>
+
+      <!-- WORKER-ONLY LINK EDITOR (VISIBLE ONLY WHEN ?admin=1 IS PRESENT) -->
+      <aside id="adminPanel" aria-label="Worker Link Editor" class="">
+        <span class="admin-badge">WORKER-ONLY MODE (?admin=1)</span>
+        <h2 class="admin-title">전 세계 배포용 제품 구매 및 회원가입 링크 설정</h2>
+        <p class="admin-desc">
+          이 관리자 창은 일반 방문자에게는 전혀 보이지 않습니다. 아래 두 링크를 입력한 뒤 <strong>[2. 전 세계 배포용 index.html 파일 다운로드]</strong>를 눌러 저장된 파일로 덮어쓰기 후 Netlify에 업로드하세요.
+        </p>
+
+        <div class="admin-field">
+          <label for="buyUrlInput">A. PRODUCT PURCHASE LINK (제품 구매 링크)</label>
+          <input type="url" id="buyUrlInput" placeholder="https://atomy.page/..." value="">
+        </div>
+
+        <div class="admin-field">
+          <label for="signupUrlInput">B. FREE MEMBERSHIP REGISTRATION LINK (무료 회원가입 링크)</label>
+          <input type="url" id="signupUrlInput" placeholder="https://us.atomy.com/gate/join/easyreg/..." value="">
+        </div>
+
+        <div class="admin-actions">
+          <button type="button" class="admin-btn admin-btn-preview" onclick="applyAdminPreview()">1. 현재 화면 미리보기 적용</button>
+          <button type="button" class="admin-btn admin-btn-test" onclick="testAdminUrl('buy')">구매 링크 새창 테스트</button>
+          <button type="button" class="admin-btn admin-btn-test" onclick="testAdminUrl('signup')">회원가입 링크 새창 테스트</button>
+          <button type="button" class="admin-btn admin-btn-export" onclick="exportDeployableHtml()">2. 전 세계 배포용 index.html 파일 다운로드</button>
+        </div>
+
+        <p id="adminStatus" aria-live="polite"></p>
+      </aside>
+    </main>
+  </div>
+
+  <script id="appScript">
+    const PRODUCT_ID = "product_atomy_organic_fermented_noni";
+    const PUBLIC_CONFIG = {
+      buyUrl: "https://atomy.page/VGucrv22",
+      signupUrl: "https://us.atomy.com/gate/join/easyreg/v2/49931562"
+    };
+
+    let activeBuyUrl = PUBLIC_CONFIG.buyUrl;
+    let activeSignupUrl = PUBLIC_CONFIG.signupUrl;
+    let currentLang = "en";
+
+    const translations = {
+      en: {
+        viewMobile: "Mobile",
+        viewPc: "PC",
+        heroBadge: "ATOMY USA · ORGANIC FERMENTED BOTANICAL",
+        heroTitle: "Atomy Organic Fermented Noni Concentrate",
+        heroHeadline: "1,440 Hours of Fermentation & Aging for Daily Vitality",
+        heroIntro: "Crafted from 100% organic Hawaiian and Indonesian Noni fruit harvested from mineral-rich volcanic soil, fermented with patented probiotics for 1,440 hours, and naturally sweetened with organic coconut sugar and calamansi.",
+        priceLabel: "US Member Price",
+        pvLabel: "Point Value (PV)",
+        priceValue: "Please Verify Current US Price",
+        pvValue: "Please Verify",
+        packSpec: "Package: 1,000g (35.27 oz) Bottle (or 30g × 30 Stick Packets Set) · USDA Organic",
+        btnBuy: "Buy Now",
+        btnSignup: "Free Sign-Up",
+        btnBuyFooter: "Buy Now",
+        btnSignupFooter: "Free Sign-Up",
+        ctaNotice: "Official Atomy USA purchase and registration links are currently being updated. Please contact Atomy Dream Center below for immediate assistance.",
+        ctaNoticeFooter: "Official Atomy USA purchase and registration links are currently being updated. Please contact Atomy Dream Center above for immediate assistance.",
+        recEyebrow: "WHO IT IS FOR",
+        recTitle: "Recommended For",
+        rec1: "People seeking a daily boost of natural vitality and overall wellness",
+        rec2: "Busy professionals and active adults looking for antioxidant-rich plant nutrition",
+        rec3: "Those who want USDA-certified organic Noni without harsh bitterness or artificial additives",
+        rec4: "Individuals looking for post-exercise recovery support and daily nutritional balance",
+        rec5: "Families who enjoy taking Noni straight, diluted in water, or mixed into smoothies",
+        featEyebrow: "WHY ATOMY ORGANIC FERMENTED NONI",
+        featTitle: "3 Key Product Features",
+        feat1Title: "1,440-Hour Patented Fermentation & Aging",
+        feat1Desc: "Fermented for 1,080 hours using 7 types of patented lactic acid bacteria and aged an additional 360 hours (1,440 hours total) to enhance smoothness, flavor, and nutrient bioavailability.",
+        feat2Title: "100% Organic Hawaiian & Indonesian Noni",
+        feat2Desc: "Grown in mineral-rich volcanic soil with abundant tropical sunlight and pure rainfall, harvested only at peak ripeness and processed from fresh whole fruit without added water.",
+        feat3Title: "Over 200 Phytochemicals & Natural Taste",
+        feat3Desc: "Rich in polyphenols, iridoids, and essential amino acids, naturally balanced with organic coconut palm sugar, organic calamansi, and organic syrup so the whole family can enjoy it easily.",
+        detEyebrow: "OFFICIAL ATOMY USA SPECIFICATIONS",
+        detTitle: "Product Details",
+        detRow1Label: "Product Name",
+        detRow1Val: "Atomy Organic Fermented Noni Concentrate",
+        detRow2Label: "US Member Price / PV",
+        detRow2Val: "Please Verify Current US Price on Atomy USA Mall",
+        detRow3Label: "Net Weight / Quantity",
+        detRow3Val: "1,000g (35.27 oz) Bottle · Also available in 30g × 30 Stick Packets (900g)",
+        detRow4Label: "Main Ingredients",
+        detRow4Val: "Organic Fermented Noni Concentrate (77.5% Fermented Noni Juice), Organic Coconut Palm Sugar, Organic Calamansi Concentrate, Organic Maltodextrin / Organic Syrup (Zero synthetic flavors, colors, or preservatives).",
+        detRow5Label: "Certification",
+        detRow5Val: "USDA Organic Certified · Patented 7-Strain Lactic Acid Fermentation",
+        detRow6Label: "Suggested Use",
+        detRow6Val: "Shake well before opening. Take 30g–40g (approx. 1 shot cup or 1 stick packet) once or twice daily, undiluted or mixed with water.",
+        detRow7Label: "Distribution / Storage",
+        detRow7Val: "Distributed by Atomy America Inc. · Refrigerate after opening and consume promptly. Store unopened bottles in a cool, dry place away from direct sunlight.",
+        howEyebrow: "SIMPLE DAILY ROUTINE",
+        howTitle: "How to Use",
+        step1Title: "Shake Well Before Pouring",
+        step1Desc: "Gently shake the bottle before each serving so the rich fermented Noni concentrate is evenly blended.",
+        step2Title: "Take 1–2 Servings Daily",
+        step2Desc: "Enjoy 30g–40g (about 1 measuring cup) 1 to 2 times a day—straight as a wellness shot or diluted in cool or lukewarm water.",
+        step3Title: "Refrigerate After Opening",
+        step3Desc: "Keep opened bottles refrigerated to maintain peak freshness. Avoid mixing with boiling hot water.",
+        faqEyebrow: "COMMON QUESTIONS",
+        faqTitle: "Frequently Asked Questions",
+        faq1Q: "What makes Atomy Organic Fermented Noni different from regular Noni juice?",
+        faq1A: "Atomy uses 100% organic Hawaiian and Indonesian Noni fermented for 1,440 hours (60 days) with 7 patented lactic acid bacteria strains, reducing the harsh odor of raw Noni while enhancing smooth taste and nutrient absorption.",
+        faq2Q: "How do I check the current US member price and become an Atomy member for free?",
+        faq2A: "Click any \"Free Sign-Up\" button on this page or scan the Membership QR Code in the Global Support section below. Atomy membership has no registration fee and no monthly auto-ship obligation, giving you direct access to official member pricing.",
+        faq3Q: "How should I store Atomy Organic Fermented Noni after opening?",
+        faq3A: "Because it contains no synthetic preservatives, always refrigerate the bottle after opening and keep the cap tightly closed. Natural sediment may settle at the bottom—simply shake well before pouring.",
+        faq4Q: "What are the Atomy USA shipping conditions?",
+        faq4A: "For individual orders in the contiguous US states, Atomy USA offers free standard shipping on orders over $120 before tax (APO/FPO/DPO free over $250; AK, HI, PR, GU, AS, VI, MP free over $600).",
+        supEyebrow: "PERSONAL ASSISTANCE",
+        supTitle: "Global Leadership Contact",
+        leaderCenter: "Atomy Dream Center",
+        leaderName: "Sang Soo Lee",
+        leaderVisionTop: "ATOMY GLOBAL LEADERSHIP",
+        leaderVisionSub: "Absolute Quality, Absolute Price",
+        btnCopyId: "Copy ID",
+        btnCopyId2: "Copy ID",
+        btnCopyPageUrl: "Copy Current Page URL",
+        qrHeading: "Atomy Free Membership Sign-Up",
+        qrCaption: "Scan QR for Free Membership",
+        qrEmpty: "Sign-up link is being updated. Please contact us for direct registration.",
+        discEyebrow: "IMPORTANT NOTICE",
+        discTitle: "Dietary Supplement Disclaimer",
+        discText: "*These statements have not been evaluated by the Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. If you are pregnant, nursing, taking medication, or have a medical condition (such as kidney disease or potassium restrictions), please consult your healthcare professional before use.",
+        msgUrlCopied: "Page URL Copied!",
+        msgLocalFile: "This is a local file address. Deploy the page online to share a public URL.",
+        msgIdCopied: "ID Copied: blue4world"
+      },
+      es: {
+        viewMobile: "Móvil",
+        viewPc: "PC",
+        heroBadge: "ATOMY USA · CONCENTRADO ORGÁNICO FERMENTADO",
+        heroTitle: "Atomy Concentrado de Noni Orgánico Fermentado",
+        heroHeadline: "1,440 Horas de Fermentación y Maduración para tu Vitalidad Diaria",
+        heroIntro: "Elaborado con fruta de Noni 100% orgánica de Hawái e Indonesia cultivada en suelos volcánicos ricos en minerales, fermentado durante 1,440 horas con probióticos patentados y endulzado naturalmente con azúcar de coco orgánico y calamansi.",
+        priceLabel: "Precio Miembro EE. UU.",
+        pvLabel: "Valor de Puntos (PV)",
+        priceValue: "Verificar Precio Actual EE. UU.",
+        pvValue: "Verificar PV",
+        packSpec: "Presentación: Botella de 1,000g (35.27 oz) (o Caja de 30 Sobres × 30g) · Orgánico USDA",
+        btnBuy: "Comprar Ahora",
+        btnSignup: "Registro Gratis",
+        btnBuyFooter: "Comprar Ahora",
+        btnSignupFooter: "Registro Gratis",
+        ctaNotice: "Los enlaces oficiales de compra y registro de Atomy USA se están actualizando. Comuníquese con Atomy Dream Center abajo para recibir ayuda inmediata.",
+        ctaNoticeFooter: "Los enlaces oficiales de compra y registro de Atomy USA se están actualizando. Comuníquese con Atomy Dream Center arriba para recibir ayuda inmediata.",
+        recEyebrow: "PARA QUIÉN ES IDEAL",
+        recTitle: "Recomendado Para",
+        rec1: "Personas que buscan un impulso diario de vitalidad natural y bienestar integral",
+        rec2: "Profesionales ocupados y adultos activos que desean nutrición vegetal rica en antioxidantes",
+        rec3: "Quienes buscan Noni con certificación orgánica USDA sin sabor amargo ni aditivos artificiales",
+        rec4: "Personas que desean apoyo para su recuperación después del ejercicio y equilibrio nutricional",
+        rec5: "Familias que disfrutan tomar Noni directo, diluido en agua o mezclado en batidos",
+        featEyebrow: "POR QUÉ ELEGIR ATOMY NONI ORGÁNICO",
+        featTitle: "3 Características Principales",
+        feat1Title: "1,440 Horas de Fermentación y Maduración Patentada",
+        feat1Desc: "Fermentado durante 1,080 horas con 7 cepas patentadas de bacterias ácido-lácticas y madurado 360 horas adicionales (1,440 horas en total) para mejorar su suavidad, sabor y absorción.",
+        feat2Title: "Noni 100% Orgánico de Hawái e Indonesia",
+        feat2Desc: "Cultivado en suelos volcánicos ricos en minerales bajo abundante sol tropical y lluvia pura, cosechado en su punto óptimo de madurez y procesado sin agua añadida.",
+        feat3Title: "Más de 200 Fitoquímicos y Sabor Natural",
+        feat3Desc: "Rico en polifenoles, iridoides y aminoácidos esenciales, equilibrado naturalmente con azúcar de palma de coco orgánico y calamansi orgánico para el disfrute de toda la familia.",
+        detEyebrow: "ESPECIFICACIONES OFICIALES ATOMY USA",
+        detTitle: "Detalles del Producto",
+        detRow1Label: "Nombre del Producto",
+        detRow1Val: "Atomy Organic Fermented Noni Concentrate",
+        detRow2Label: "Precio Miembro EE. UU. / PV",
+        detRow2Val: "Verificar precio actual de miembro en Atomy USA",
+        detRow3Label: "Contenido Neto / Cantidad",
+        detRow3Val: "Botella de 1,000g (35.27 oz) · También disponible en 30 sobres × 30g (900g)",
+        detRow4Label: "Ingredientes Principales",
+        detRow4Val: "Concentrado de Noni Orgánico Fermentado (77.5% Jugo de Noni Fermentado), Azúcar de Palma de Coco Orgánico, Concentrado de Calamansi Orgánico, Jarabe / Maltodextrina Orgánica (Sin sabores, colorantes ni conservantes sintéticos).",
+        detRow5Label: "Certificación",
+        detRow5Val: "Certificado Orgánico USDA · Fermentación Patentada de 7 Cepas Lácticas",
+        detRow6Label: "Uso Sugerido",
+        detRow6Val: "Agite bien antes de abrir. Tome 30g–40g (aprox. 1 vasito medidor o 1 sobre) una o dos veces al día, puro o diluido en agua.",
+        detRow7Label: "Distribución / Almacenamiento",
+        detRow7Val: "Distribuido por Atomy America Inc. · Refrigere después de abrir y consuma pronto. Guarde las botellas cerradas en un lugar fresco y seco.",
+        howEyebrow: "RUTINA DIARIA SENCILLA",
+        howTitle: "Modo de Uso",
+        step1Title: "Agite Bien Antes de Servir",
+        step1Desc: "Agite suavemente la botella antes de cada porción para mezclar de manera uniforme el concentrado fermentado.",
+        step2Title: "Tome 1 a 2 Porciones al Día",
+        step2Desc: "Disfrute 30g–40g (aprox. 1 vasito medidor) 1 o 2 veces al día, directo o mezclado con agua fresca o tibia.",
+        step3Title: "Refrigere Después de Abrir",
+        step3Desc: "Mantenga la botella refrigerada una vez abierta para conservar su frescura. Evite mezclarlo con agua hirviendo.",
+        faqEyebrow: "PREGUNTAS FRECUENTES",
+        faqTitle: "Preguntas Frecuentes",
+        faq1Q: "¿Qué diferencia al Noni Orgánico Fermentado de Atomy del jugo de Noni común?",
+        faq1A: "Atomy utiliza Noni 100% orgánico de Hawái e Indonesia fermentado durante 1,440 horas (60 días) con 7 cepas patentadas de probióticos, reduciendo el olor fuerte del Noni crudo y mejorando su sabor suave y biodisponibilidad.",
+        faq2Q: "¿Cómo verifico el precio actual en EE. UU. y me registro gratis en Atomy?",
+        faq2A: "Haga clic en cualquier botón \"Registro Gratis\" en esta página o escanee el código QR de membresía en la sección de Soporte Global. La membresía de Atomy no tiene costo de inscripción ni compras mensuales obligatorias.",
+        faq3Q: "¿Cómo debo guardar el Noni Orgánico Fermentado después de abrirlo?",
+        faq3A: "Como no contiene conservantes sintéticos, refrigere siempre la botella después de abrirla y mantenga la tapa bien cerrada. Es normal que haya sedimentos naturales; solo agite bien antes de servir.",
+        faq4Q: "¿Cuáles son las condiciones de envío de Atomy USA?",
+        faq4A: "Para pedidos individuales dentro de los estados contiguos de EE. UU., Atomy USA ofrece envío estándar gratuito en compras superiores a $120 antes de impuestos (APO/FPO/DPO gratis desde $250; AK, HI, PR, GU, AS, VI, MP gratis desde $600).",
+        supEyebrow: "ASISTENCIA PERSONAL",
+        supTitle: "Contacto de Liderazgo Global",
+        leaderCenter: "Atomy Dream Center",
+        leaderName: "Sang Soo Lee",
+        leaderVisionTop: "ATOMY GLOBAL LEADERSHIP",
+        leaderVisionSub: "Calidad Absoluta, Precio Absoluto",
+        btnCopyId: "Copiar ID",
+        btnCopyId2: "Copiar ID",
+        btnCopyPageUrl: "Copiar URL de Esta Página",
+        qrHeading: "Registro Gratuito de Membresía Atomy",
+        qrCaption: "Escanee el QR para Membresía Gratis",
+        qrEmpty: "El enlace de registro se está actualizando. Contáctenos para registro directo.",
+        discEyebrow: "AVISO IMPORTANTE",
+        discTitle: "Aviso de Suplemento Dietético",
+        discText: "*Estas declaraciones no han sido evaluadas por la Administración de Alimentos y Medicamentos (FDA). Este producto no está destinado a diagnosticar, tratar, curar ni prevenir ninguna enfermedad. Si está embarazada, amamantando, tomando medicamentos o tiene alguna condición médica (como enfermedad renal o restricción de potasio), consulte a su médico antes de usarlo.",
+        msgUrlCopied: "¡URL de la página copiada!",
+        msgLocalFile: "Esta es una dirección de archivo local. Publique la página en línea para compartir una URL pública.",
+        msgIdCopied: "ID copiado: blue4world"
+      },
+      ko: {
+        viewMobile: "모바일",
+        viewPc: "PC",
+        heroBadge: "애터미 미국 공식 · 유기농 발효 노니 농축액",
+        heroTitle: "애터미 유기농 발효 노니 농축액",
+        heroHeadline: "1,440시간 발효·숙성의 깊은 영양, 매일 채우는 활력 에너지",
+        heroIntro: "미네랄이 풍부한 화산토에서 자란 100% 유기농 하와이·인도네시아산 노니를 특허 유산균으로 1,440시간 발효·숙성하고, 유기농 코코넛슈거와 유기농 깔라만시로 온 가족이 맛있게 즐길 수 있도록 담았습니다.",
+        priceLabel: "미국 회원가",
+        pvLabel: "포인트 (PV)",
+        priceValue: "확인 필요 (공식몰 기준)",
+        pvValue: "확인 필요",
+        packSpec: "구성: 1,000g (35.27 oz) 병 (또는 30g × 30포 스틱 세트) · 미국 농무부(USDA) 유기농 인증",
+        btnBuy: "제품 구매하기",
+        btnSignup: "무료 회원가입",
+        btnBuyFooter: "제품 구매하기",
+        btnSignupFooter: "무료 회원가입",
+        ctaNotice: "현재 애터미 미국 공식 구매 및 회원가입 링크를 업데이트 중입니다. 아래 애터미 드림센터로 연락해 주시면 즉시 안내해 드립니다.",
+        ctaNoticeFooter: "현재 애터미 미국 공식 구매 및 회원가입 링크를 업데이트 중입니다. 위 애터미 드림센터로 연락해 주시면 즉시 안내해 드립니다.",
+        recEyebrow: "추천 대상",
+        recTitle: "이런 분들께 추천합니다",
+        rec1: "바쁜 일상 속에서 매일 활력과 건강한 에너지를 채우고 싶으신 분",
+        rec2: "항산화 영양소와 풍부한 식물성 파이토케미컬 섭취를 원하시는 분",
+        rec3: "노니 특유의 씁쓸한 향 때문에 망설였으나 맛있게 드시고 싶으신 분",
+        rec4: "운동 전후 활력 보충과 균형 잡힌 영양 관리를 원하시는 분",
+        rec5: "USDA 유기농 인증을 받은 믿을 수 있는 발효 노니를 온 가족이 함께 드시고 싶으신 분",
+        featEyebrow: "애터미 유기농 발효 노니만의 특별함",
+        featTitle: "3가지 핵심 특장점",
+        feat1Title: "1,440시간 특허 유산균 발효 및 숙성 공법",
+        feat1Desc: "특허받은 7종 복합 유산균으로 1,080시간 발효 후 360시간 숙성(총 1,440시간) 과정을 거쳐 노니 특유의 자극적인 향은 줄이고 부드러운 목넘김과 영양 흡수율을 높였습니다.",
+        feat2Title: "청정 화산토에서 자란 100% 유기농 노니",
+        feat2Desc: "풍부한 열대 태양과 깨끗한 빗물, 미네랄이 가득한 하와이·인도네시아 화산토에서 완숙된 유기농 노니 생과만을 엄선하여 물 한 방울 섞지 않고 발효했습니다.",
+        feat3Title: "200여 종 파이토케미컬과 깔끔하고 상큼한 맛",
+        feat3Desc: "폴리페놀, 이리도이드, 필수 아미노산 등 풍부한 식물 영양소에 유기농 코코넛슈거와 유기농 깔라만시 농축액을 더해 남녀노소 누구나 부담 없이 즐길 수 있습니다.",
+        detEyebrow: "애터미 미국 공식 제품 정보",
+        detTitle: "제품 상세 정보",
+        detRow1Label: "제품명",
+        detRow1Val: "애터미 유기농 발효 노니 농축액 (Atomy Organic Fermented Noni Concentrate)",
+        detRow2Label: "미국 회원가 / PV",
+        detRow2Val: "애터미 미국 공식 쇼핑몰 현재 회원가 및 PV 확인 필요",
+        detRow3Label: "내용량 / 구성",
+        detRow3Val: "1,000g (35.27 oz) 병 · 스틱형 30g × 30포 (900g) 구성 선택 가능",
+        detRow4Label: "주요 원료",
+        detRow4Val: "유기농 발효 노니 농축액 (발효 노니주스 77.5%), 유기농 코코넛슈거, 유기농 깔라만시 농축액, 유기농 시럽/말토덱스트린 (합성향료·합성착색료·합성보존료 무첨가)",
+        detRow5Label: "인증 정보",
+        detRow5Val: "미국 농무부(USDA) 유기농 인증 · 7종 복합 유산균 특허 발효 공법",
+        detRow6Label: "섭취 방법",
+        detRow6Val: "섭취 전 충분히 흔들어 1일 1~2회, 1회 30g~40g(동봉된 계량컵 1컵 또는 1포)을 원액 그대로 또는 물에 희석하여 섭취하십시오.",
+        detRow7Label: "판매원 / 보관방법",
+        detRow7Val: "Atomy America Inc. · 개봉 후에는 반드시 냉장 보관하시고 가급적 빠른 시일 내에 드십시오. 미개봉 시 직사광선을 피해 서늘한 곳에 보관하십시오.",
+        howEyebrow: "간편한 데일리 루틴",
+        howTitle: "섭취 방법",
+        step1Title: "섭취 전 충분히 흔들기",
+        step1Desc: "유기농 노니 고유의 침전물이 생길 수 있으므로 드시기 전 병을 가볍게 잘 흔들어 주세요.",
+        step2Title: "1일 1~2회, 30g~40g 섭취",
+        step2Desc: "계량컵 1잔(30g~40g)을 원액 그대로 드시거나 시원한 물·미지근한 물에 타서 하루 1~2회 즐기세요.",
+        step3Title: "개봉 후 반드시 냉장 보관",
+        step3Desc: "합성보존료를 넣지 않은 발효 제품이므로 개봉 후에는 뚜껑을 꼭 닫아 냉장 보관해 주세요. (뜨거운 물은 피해 주세요.)",
+        faqEyebrow: "자주 묻는 질문",
+        faqTitle: "FAQ",
+        faq1Q: "일반 노니 주스와 애터미 유기농 발효 노니의 차이점은 무엇인가요?",
+        faq1A: "100% 유기농 노니를 7종 특허 유산균으로 1,440시간(60일) 동안 발효·숙성하여 거친 향과 떫은맛을 부드럽게 잡고 유효 성분의 체내 이용률을 높인 고농축 발효 제품입니다.",
+        faq2Q: "현재 미국 회원가 확인 및 무료 회원가입은 어떻게 하나요?",
+        faq2A: "이 페이지의 '무료 회원가입' 버튼을 누르시거나 하단 글로벌 지원 섹션의 QR 코드를 스마트폰으로 스캔하시면 가입비나 월간 의무 구매 없이 무료 회원 가입 후 공식 회원가를 바로 확인하실 수 있습니다.",
+        faq3Q: "개봉 후 보관은 어떻게 해야 하나요?",
+        faq3A: "합성보존료가 들어있지 않으므로 개봉 후에는 반드시 냉장고에 보관해 주세요. 바닥에 가라앉는 성분은 노니 고유의 영양 성분이므로 잘 흔들어 드시면 됩니다.",
+        faq4Q: "애터미 미국 배송비 기준은 어떻게 되나요?",
+        faq4A: "미국 본토(48개 주) 개인 주문 기준 세전 $120 이상 구매 시 무료 배송이 적용됩니다. (APO/FPO/DPO는 $250 이상, 알래스카·하와이·푸에르토리코 등 미국령은 $600 이상 무료 배송)",
+        supEyebrow: "1:1 개인 맞춤 안내",
+        supTitle: "글로벌 리더십 문의",
+        leaderCenter: "애터미 드림센터",
+        leaderName: "이상수 본부장",
+        leaderVisionTop: "애터미 글로벌 리더십",
+        leaderVisionSub: "절대품질 절대가격",
+        btnCopyId: "아이디 복사",
+        btnCopyId2: "아이디 복사",
+        btnCopyPageUrl: "현재 페이지 주소 복사",
+        qrHeading: "애터미 무료 회원가입",
+        qrCaption: "스마트폰으로 QR 스캔 시 무료 가입",
+        qrEmpty: "현재 회원가입 링크를 업데이트 중입니다. 직접 가입 안내는 연락처로 문의해 주세요.",
+        discEyebrow: "주의사항",
+        discTitle: "건강기능식품 안내문 (FDA 면책조항)",
+        discText: "*본 내용은 미국 식품의약국(FDA)의 평가를 받지 않았습니다. 본 제품은 질병의 진단, 치료, 경감 또는 예방을 목적으로 하는 의약품이 아닙니다. 임산부, 수유부, 의약품 복용 중이거나 신장 질환·칼륨 제한 등 특이 체질이 있는 분은 섭취 전 전문가와 상담하시기 바랍니다.",
+        msgUrlCopied: "Page URL Copied!",
+        msgLocalFile: "This is a local file address. Deploy the page online to share a public URL.",
+        msgIdCopied: "아이디가 복사되었습니다: blue4world"
+      }
+    };
+
+    function isValidHttpUrl(str) {
+      if (!str || typeof str !== "string") return false;
+      const trimmed = str.trim();
+      if (!/^https?:\/\//i.test(trimmed)) return false;
+      try {
+        const u = new URL(trimmed);
+        return u.protocol === "http:" || u.protocol === "https:";
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function setLang(lang) {
+      if (!translations[lang]) lang = "en";
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+
+      const dict = translations[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+
+      syncLinksAndQr();
+    }
+
+    function setViewMode(mode) {
+      const isPc = mode === "pc";
+      document.body.classList.toggle("view-pc", isPc);
+      document.body.classList.toggle("view-mobile", !isPc);
+
+      document.querySelectorAll(".view-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.view === (isPc ? "pc" : "mobile"));
+      });
+    }
+
+    function syncLinksAndQr() {
+      const validBuy = isValidHttpUrl(activeBuyUrl);
+      const validSignup = isValidHttpUrl(activeSignupUrl);
+
+      document.querySelectorAll(".js-buy-link").forEach((el) => {
+        if (validBuy) {
+          el.href = activeBuyUrl.trim();
+          el.classList.remove("disabled");
+          el.removeAttribute("aria-disabled");
+        } else {
+          el.href = "#";
+          el.classList.add("disabled");
+          el.setAttribute("aria-disabled", "true");
+        }
+      });
+
+      document.querySelectorAll(".js-signup-link").forEach((el) => {
+        if (validSignup) {
+          el.href = activeSignupUrl.trim();
+          el.classList.remove("disabled");
+          el.removeAttribute("aria-disabled");
+        } else {
+          el.href = "#";
+          el.classList.add("disabled");
+          el.setAttribute("aria-disabled", "true");
+        }
+      });
+
+      const showNotice = !validBuy || !validSignup;
+      document.querySelectorAll(".js-cta-notice").forEach((el) => {
+        el.classList.toggle("visible", showNotice);
+      });
+
+      renderMembershipQr(validSignup ? activeSignupUrl.trim() : "");
+    }
+
+    function handleImgError(imgEl) {
+      const frame = imgEl.closest(".img-frame");
+      if (!frame) return;
+      const slot = frame.getAttribute("data-img-slot") || "image.jpg";
+      const label = frame.getAttribute("data-img-label") || "Product Visual";
+      frame.innerHTML = "";
+      const box = document.createElement("div");
+      box.className = "img-placeholder";
+      const strong = document.createElement("strong");
+      strong.textContent = label;
+      const span = document.createElement("span");
+      span.textContent = "Place '" + slot + "' in the same folder as index.html";
+      box.appendChild(strong);
+      box.appendChild(span);
+      frame.appendChild(box);
+    }
+
+    function copyTextValue(text, label) {
+      const statusEl = document.getElementById("copyStatusMsg");
+      const msg = translations[currentLang].msgIdCopied || ("Copied: " + text);
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          statusEl.textContent = msg;
+        }).catch(() => {
+          fallbackCopy(text, statusEl, msg);
+        });
+      } else {
+        fallbackCopy(text, statusEl, msg);
+      }
+    }
+
+    function copyCurrentPageUrl() {
+      const statusEl = document.getElementById("copyStatusMsg");
+      const href = window.location.href;
+      if (href.startsWith("file:///")) {
+        statusEl.textContent = translations[currentLang].msgLocalFile;
+        return;
+      }
+      const successMsg = translations[currentLang].msgUrlCopied;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(href).then(() => {
+          statusEl.textContent = successMsg;
+        }).catch(() => {
+          fallbackCopy(href, statusEl, successMsg);
+        });
+      } else {
+        fallbackCopy(href, statusEl, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, statusEl, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        statusEl.textContent = successMsg;
+      } catch (e) {
+        statusEl.textContent = text;
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* ============================================================
+       SELF-CONTAINED ISO/IEC 18004 QR CODE GENERATOR (BYTE MODE)
+       Supports Versions 1 to 10 (up to 271 UTF-8 bytes)
+       ============================================================ */
+    const QRGen = (function () {
+      const EXP = new Array(256);
+      const LOG = new Array(256);
+      for (let i = 0; i < 8; i++) EXP[i] = 1 << i;
+      for (let i = 8; i < 256; i++) {
+        EXP[i] = EXP[i - 4] ^ EXP[i - 5] ^ EXP[i - 6] ^ EXP[i - 8];
+      }
+      for (let i = 0; i < 255; i++) LOG[EXP[i]] = i;
+
+      function gfMul(a, b) {
+        if (a === 0 || b === 0) return 0;
+        return EXP[(LOG[a] + LOG[b]) % 255];
+      }
+
+      function rsGenPoly(ecLen) {
+        let poly = [1];
+        for (let i = 0; i < ecLen; i++) {
+          const next = new Array(poly.length + 1).fill(0);
+          for (let j = 0; j < poly.length; j++) {
+            next[j] ^= poly[j];
+            next[j + 1] ^= gfMul(poly[j], EXP[i]);
+          }
+          poly = next;
+        }
+        return poly;
+      }
+
+      function rsEncode(data, ecLen) {
+        const gen = rsGenPoly(ecLen);
+        const res = data.slice().concat(new Array(ecLen).fill(0));
+        for (let i = 0; i < data.length; i++) {
+          const coef = res[i];
+          if (coef !== 0) {
+            for (let j = 0; j < gen.length; j++) {
+              res[i + j] ^= gfMul(gen[j], coef);
+            }
+          }
+        }
+        return res.slice(data.length);
+      }
+
+      const VER_SPECS = [
+        null,
+        { cap: 17, total: 26, ecPerBlock: 7, blocks: [[1, 19]] },
+        { cap: 32, total: 44, ecPerBlock: 10, blocks: [[1, 34]] },
+        { cap: 53, total: 70, ecPerBlock: 15, blocks: [[1, 55]] },
+        { cap: 78, total: 100, ecPerBlock: 20, blocks: [[1, 80]] },
+        { cap: 106, total: 134, ecPerBlock: 26, blocks: [[1, 108]] },
+        { cap: 134, total: 172, ecPerBlock: 18, blocks: [[2, 68]] },
+        { cap: 154, total: 196, ecPerBlock: 20, blocks: [[2, 78]] },
+        { cap: 192, total: 242, ecPerBlock: 24, blocks: [[2, 97]] },
+        { cap: 230, total: 292, ecPerBlock: 30, blocks: [[2, 116]] },
+        { cap: 271, total: 346, ecPerBlock: 18, blocks: [[2, 68], [2, 69]] }
+      ];
+
+      const ALIGN_POS = [
+        null,
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50]
+      ];
+
+      function utf8Bytes(str) {
+        return Array.from(new TextEncoder().encode(str));
+      }
+
+      function createMatrix(ver) {
+        const size = ver * 4 + 17;
+        const mod = Array.from({ length: size }, () => new Array(size).fill(null));
+        const isFunc = Array.from({ length: size }, () => new Array(size).fill(false));
+
+        function setFunc(r, c, val) {
+          if (r >= 0 && r < size && c >= 0 && c < size) {
+            mod[r][c] = val ? 1 : 0;
+            isFunc[r][c] = true;
+          }
+        }
+
+        function placeFinder(r0, c0) {
+          for (let r = -1; r <= 7; r++) {
+            for (let c = -1; c <= 7; c++) {
+              const inOuter = r >= 0 && r <= 6 && c >= 0 && c <= 6;
+              const inInner = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+              const onBorder = r === 0 || r === 6 || c === 0 || c === 6;
+              setFunc(r0 + r, c0 + c, inOuter && (onBorder || inInner));
+            }
+          }
+        }
+
+        placeFinder(0, 0);
+        placeFinder(0, size - 7);
+        placeFinder(size - 7, 0);
+
+        for (let i = 8; i < size - 8; i++) {
+          setFunc(6, i, i % 2 === 0);
+          setFunc(i, 6, i % 2 === 0);
+        }
+
+        const ap = ALIGN_POS[ver];
+        for (let i = 0; i < ap.length; i++) {
+          for (let j = 0; j < ap.length; j++) {
+            const r = ap[i];
+            const c = ap[j];
+            if (isFunc[r][c]) continue;
+            for (let dr = -2; dr <= 2; dr++) {
+              for (let dc = -2; dc <= 2; dc++) {
+                const dark = Math.max(Math.abs(dr), Math.abs(dc)) !== 1;
+                setFunc(r + dr, c + dc, dark);
+              }
+            }
+          }
+        }
+
+        for (let i = 0; i < 9; i++) {
+          if (!isFunc[8][i]) setFunc(8, i, false);
+          if (!isFunc[i][8]) setFunc(i, 8, false);
+        }
+        for (let i = 0; i < 8; i++) {
+          setFunc(8, size - 1 - i, false);
+          setFunc(size - 1 - i, 8, false);
+        }
+        setFunc(size - 8, 8, true);
+
+        if (ver >= 7) {
+          let vBits = ver << 12;
+          let rem = vBits;
+          for (let i = 17; i >= 12; i--) {
+            if ((rem >> i) & 1) rem ^= (0x1f25 << (i - 12));
+          }
+          vBits |= rem;
+          for (let i = 0; i < 18; i++) {
+            const bit = ((vBits >> i) & 1) === 1;
+            const r = Math.floor(i / 3);
+            const c = size - 11 + (i % 3);
+            setFunc(r, c, bit);
+            setFunc(c, r, bit);
+          }
+        }
+
+        return { size, mod, isFunc };
+      }
+
+      function buildCodewords(bytes, ver) {
+        const spec = VER_SPECS[ver];
+        const dataCap = spec.blocks.reduce((acc, b) => acc + b[0] * b[1], 0);
+        const bits = [];
+
+        function pushBits(val, len) {
+          for (let i = len - 1; i >= 0; i--) {
+            bits.push((val >> i) & 1);
+          }
+        }
+
+        pushBits(0b0100, 4);
+        pushBits(bytes.length, ver >= 10 ? 16 : 8);
+        for (const b of bytes) pushBits(b, 8);
+
+        const maxBits = dataCap * 8;
+        const termLen = Math.min(4, maxBits - bits.length);
+        pushBits(0, termLen);
+        while (bits.length % 8 !== 0) bits.push(0);
+
+        const dataBytes = [];
+        for (let i = 0; i < bits.length; i += 8) {
+          let byte = 0;
+          for (let j = 0; j < 8; j++) byte = (byte << 1) | bits[i + j];
+          dataBytes.push(byte);
+        }
+
+        const pads = [0xec, 0x11];
+        let pIdx = 0;
+        while (dataBytes.length < dataCap) {
+          dataBytes.push(pads[pIdx % 2]);
+          pIdx++;
+        }
+
+        const dBlocks = [];
+        const ecBlocks = [];
+        let offset = 0;
+        for (const [count, len] of spec.blocks) {
+          for (let b = 0; b < count; b++) {
+            const slice = dataBytes.slice(offset, offset + len);
+            offset += len;
+            dBlocks.push(slice);
+            ecBlocks.push(rsEncode(slice, spec.ecPerBlock));
+          }
+        }
+
+        const finalBytes = [];
+        const maxDataLen = Math.max(...dBlocks.map((b) => b.length));
+        for (let i = 0; i < maxDataLen; i++) {
+          for (const blk of dBlocks) {
+            if (i < blk.length) finalBytes.push(blk[i]);
+          }
+        }
+        for (let i = 0; i < spec.ecPerBlock; i++) {
+          for (const blk of ecBlocks) {
+            finalBytes.push(blk[i]);
+          }
+        }
+        return finalBytes;
+      }
+
+      function applyDataAndMask(grid, codewords, maskId) {
+        const { size, mod, isFunc } = grid;
+        const out = mod.map((r) => r.slice());
+        const maskFn = [
+          (r, c) => (r + c) % 2 === 0,
+          (r, c) => r % 2 === 0,
+          (r, c) => c % 3 === 0,
+          (r, c) => (r + c) % 3 === 0,
+          (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0,
+          (r, c) => ((r * c) % 2) + ((r * c) % 3) === 0,
+          (r, c) => (((r * c) % 2) + ((r * c) % 3)) % 2 === 0,
+          (r, c) => (((r + c) % 2) + ((r * c) % 3)) % 2 === 0
+        ][maskId];
+
+        let bitIdx = 0;
+        const totalBits = codewords.length * 8;
+        let dirUp = true;
+
+        for (let col = size - 1; col > 0; col -= 2) {
+          if (col === 6) col--;
+          for (let step = 0; step < size; step++) {
+            const r = dirUp ? size - 1 - step : step;
+            for (let dc = 0; dc < 2; dc++) {
+              const c = col - dc;
+              if (isFunc[r][c]) continue;
+              let bit = 0;
+              if (bitIdx < totalBits) {
+                bit = (codewords[bitIdx >> 3] >> (7 - (bitIdx & 7))) & 1;
+                bitIdx++;
+              }
+              if (maskFn(r, c)) bit ^= 1;
+              out[r][c] = bit;
+            }
+          }
+          dirUp = !dirUp;
+        }
+
+        const data = (0b01 << 3) | maskId;
+        let rem = data << 10;
+        for (let i = 14; i >= 10; i--) {
+          if ((rem >> i) & 1) rem ^= 0x537 << (i - 10);
+        }
+        const fmt = ((data << 10) | rem) ^ 0x5412;
+
+        const fmtCoords1 = [
+          [8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5], [8, 7], [8, 8],
+          [7, 8], [5, 8], [4, 8], [3, 8], [2, 8], [1, 8], [0, 8]
+        ];
+        const fmtCoords2 = [
+          [size - 1, 8], [size - 2, 8], [size - 3, 8], [size - 4, 8],
+          [size - 5, 8], [size - 6, 8], [size - 7, 8], [8, size - 8],
+          [8, size - 7], [8, size - 6], [8, size - 5], [8, size - 4],
+          [8, size - 3], [8, size - 2], [8, size - 1]
+        ];
+        for (let i = 0; i < 15; i++) {
+          const b = (fmt >> i) & 1;
+          out[fmtCoords1[i][0]][fmtCoords1[i][1]] = b;
+          out[fmtCoords2[i][0]][fmtCoords2[i][1]] = b;
+        }
+
+        return out;
+      }
+
+      function penaltyScore(mat) {
+        const n = mat.length;
+        let score = 0;
+        for (let r = 0; r < n; r++) {
+          let run = 1;
+          for (let c = 1; c < n; c++) {
+            if (mat[r][c] === mat[r][c - 1]) {
+              run++;
+              if (run === 5) score += 3;
+              else if (run > 5) score += 1;
+            } else run = 1;
+          }
+        }
+        for (let c = 0; c < n; c++) {
+          let run = 1;
+          for (let r = 1; r < n; r++) {
+            if (mat[r][c] === mat[r - 1][c]) {
+              run++;
+              if (run === 5) score += 3;
+              else if (run > 5) score += 1;
+            } else run = 1;
+          }
+        }
+        for (let r = 0; r < n - 1; r++) {
+          for (let c = 0; c < n - 1; c++) {
+            const v = mat[r][c];
+            if (v === mat[r][c + 1] && v === mat[r + 1][c] && v === mat[r + 1][c + 1]) {
+              score += 3;
+            }
+          }
+        }
+        return score;
+      }
+
+      function encode(text) {
+        const bytes = utf8Bytes(text);
+        let ver = 1;
+        while (ver <= 10 && VER_SPECS[ver].cap < bytes.length) ver++;
+        if (ver > 10) return null;
+
+        const grid = createMatrix(ver);
+        const codewords = buildCodewords(bytes, ver);
+        let bestMat = null;
+        let bestScore = Infinity;
+
+        for (let m = 0; m < 8; m++) {
+          const cand = applyDataAndMask(grid, codewords, m);
+          const sc = penaltyScore(cand);
+          if (sc < bestScore) {
+            bestScore = sc;
+            bestMat = cand;
+          }
+        }
+        return bestMat;
+      }
+
+      return { encode };
+    })();
+
+    function renderMembershipQr(url) {
+      const canvas = document.getElementById("qrCanvas");
+      const emptyMsg = document.getElementById("qrEmptyMsg");
+      if (!canvas || !emptyMsg) return;
+
+      if (!isValidHttpUrl(url)) {
+        canvas.style.display = "none";
+        emptyMsg.style.display = "block";
+        return;
+      }
+
+      const matrix = QRGen.encode(url);
+      if (!matrix) {
+        canvas.style.display = "none";
+        emptyMsg.style.display = "block";
+        return;
+      }
+
+      canvas.style.display = "block";
+      emptyMsg.style.display = "none";
+
+      const ctx = canvas.getContext("2d");
+      const size = 220;
+      const quiet = 4;
+      const count = matrix.length + quiet * 2;
+      const scale = size / count;
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, 0, size, size);
+
+      ctx.fillStyle = "#000000";
+      for (let r = 0; r < matrix.length; r++) {
+        for (let c = 0; c < matrix.length; c++) {
+          if (matrix[r][c] === 1) {
+            const x = Math.floor((c + quiet) * scale);
+            const y = Math.floor((r + quiet) * scale);
+            const w = Math.ceil((c + quiet + 1) * scale) - x;
+            const h = Math.ceil((r + quiet + 1) * scale) - y;
+            ctx.fillRect(x, y, w, h);
+          }
+        }
+      }
+    }
+
+    /* ============================================================
+       WORKER-ONLY LINK EDITOR & EXPORT (?admin=1)
+       ============================================================ */
+    function initAdminIfAuthorized() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("admin") === "1") {
+        const panel = document.getElementById("adminPanel");
+        panel.classList.add("open");
+        document.getElementById("buyUrlInput").value = activeBuyUrl || "";
+        document.getElementById("signupUrlInput").value = activeSignupUrl || "";
+      }
+    }
+
+    function applyAdminPreview() {
+      const buyVal = document.getElementById("buyUrlInput").value.trim();
+      const signupVal = document.getElementById("signupUrlInput").value.trim();
+      const statusEl = document.getElementById("adminStatus");
+
+      if (buyVal && !isValidHttpUrl(buyVal)) {
+        statusEl.textContent = "오류: 구매 링크는 http:// 또는 https:// 로 시작하는 올바른 주소여야 합니다.";
+        return false;
+      }
+      if (signupVal && !isValidHttpUrl(signupVal)) {
+        statusEl.textContent = "오류: 무료 회원가입 링크는 http:// 또는 https:// 로 시작하는 올바른 주소여야 합니다.";
+        return false;
+      }
+
+      activeBuyUrl = buyVal;
+      activeSignupUrl = signupVal;
+      syncLinksAndQr();
+      statusEl.textContent = "현재 화면 미리보기에 링크와 QR 코드가 적용되었습니다. 아래 [2. 전 세계 배포용 index.html 파일 다운로드]를 눌러 배포 파일을 저장하세요.";
+      return true;
+    }
+
+    function testAdminUrl(type) {
+      const val = type === "buy"
+        ? document.getElementById("buyUrlInput").value.trim()
+        : document.getElementById("signupUrlInput").value.trim();
+      const statusEl = document.getElementById("adminStatus");
+
+      if (!isValidHttpUrl(val)) {
+        statusEl.textContent = "테스트할 올바른 http:// 또는 https:// 주소를 먼저 입력해 주세요.";
+        return;
+      }
+      window.open(val, "_blank", "noopener,noreferrer");
+    }
+
+    function exportDeployableHtml() {
+      if (!applyAdminPreview()) return;
+
+      const buyVal = document.getElementById("buyUrlInput").value.trim();
+      const signupVal = document.getElementById("signupUrlInput").value.trim();
+
+      const clone = document.documentElement.cloneNode(true);
+      clone.setAttribute("lang", "en");
+
+      const bodyClone = clone.querySelector("body");
+      bodyClone.classList.remove("view-pc");
+      bodyClone.classList.add("view-mobile");
+
+      clone.querySelectorAll(".lang-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.lang === "en");
+      });
+      clone.querySelectorAll(".view-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.view === "mobile");
+      });
+
+      const enDict = translations.en;
+      clone.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (enDict[key] !== undefined) el.textContent = enDict[key];
+      });
+
+      const adminClone = clone.querySelector("#adminPanel");
+      if (adminClone) adminClone.classList.remove("open");
+      const buyInputClone = clone.querySelector("#buyUrlInput");
+      if (buyInputClone) buyInputClone.setAttribute("value", "");
+      const signupInputClone = clone.querySelector("#signupUrlInput");
+      if (signupInputClone) signupInputClone.setAttribute("value", "");
+      const adminStatusClone = clone.querySelector("#adminStatus");
+      if (adminStatusClone) adminStatusClone.textContent = "";
+      const copyStatusClone = clone.querySelector("#copyStatusMsg");
+      if (copyStatusClone) copyStatusClone.textContent = "";
+
+      const scriptClone = clone.querySelector("#appScript");
+      if (scriptClone) {
+        const configBlock =
+          "const PUBLIC_CONFIG = {\n" +
+          "      buyUrl: " + JSON.stringify(buyVal) + ",\n" +
+          "      signupUrl: " + JSON.stringify(signupVal) + "\n" +
+          "    };";
+        scriptClone.textContent = scriptClone.textContent.replace(
+          /const PUBLIC_CONFIG = \{[\s\S]*?\};/,
+          configBlock
+        );
+      }
+
+      const finalHtml = "<!DOCTYPE html>\n" + clone.outerHTML;
+      const blob = new Blob([finalHtml], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      document.getElementById("adminStatus").textContent =
+        "전 세계 배포용 index.html 다운로드가 완료되었습니다! 기존 폴더의 index.html을 이 파일로 덮어쓴 뒤 Netlify에 업로드하세요.";
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setLang(btn.dataset.lang));
+    });
+
+    document.querySelectorAll(".view-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setViewMode(btn.dataset.view));
+    });
+
+    document.querySelectorAll(".faq-q").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = btn.closest(".faq-item");
+        const isOpen = item.classList.toggle("open");
+        btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      });
+    });
+
+    setLang("en");
+    setViewMode("mobile");
+    initAdminIfAuthorized();
+  </script>
+
+</body></html>
